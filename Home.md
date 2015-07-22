@@ -5,7 +5,10 @@ This is a C# application designed to read modern Cryengine files so they can be 
 For certain types of assets, Powershell scripts also exist to allow for simple importing of these files into Blender.  See the Asset Importer and Mech Importer projects also under http://github.com/Markemp.
 
 ## Data Format
+TBD
 
 ## Input
+TBD
 
 ## Output
+TBD
